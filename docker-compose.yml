@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: jobapply
+      POSTGRES_PASSWORD: jobapply
+      POSTGRES_DB: jobapply
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://jobapply:jobapply@postgres:5432/jobapply
+      JWT_SECRET: dev-local-secret-change-me
+      CORS_ORIGINS: http://localhost:5173
+      INVITE_ONLY: "false"
+      BOT_WORKER_ENABLED: "false"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend/app:/app/app
+
+  frontend:
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    volumes:
+      - ./frontend:/app
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

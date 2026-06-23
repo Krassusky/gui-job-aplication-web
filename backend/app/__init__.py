@@ -1,0 +1,1 @@
+"""JobApply Web — FastAPI backend."""

@@ -1,0 +1,49 @@
+{
+  "app": {
+    "title": "JobApply Web",
+    "page_title": "JobApply — Painel de Candidaturas"
+  },
+  "auth": {
+    "login_title": "Entrar",
+    "register_title": "Criar conta",
+    "email": "E-mail",
+    "password": "Senha",
+    "display_name": "Nome de exibição",
+    "invite_code": "Código de convite",
+    "login_button": "Entrar",
+    "register_button": "Criar conta",
+    "no_account": "Não tem uma conta?",
+    "has_account": "Já tem uma conta?",
+    "register_link": "Cadastre-se",
+    "login_link": "Entrar",
+    "logout": "Sair",
+    "error_invalid": "E-mail ou senha inválidos",
+    "error_generic": "Algo deu errado. Tente novamente."
+  },
+  "nav": {
+    "dashboard": "Painel",
+    "workflow": "Guia",
+    "applications": "Candidaturas",
+    "profile": "Perfil",
+    "settings": "Configurações",
+    "analytics": "Análises",
+    "resumes": "Currículos"
+  },
+  "dashboard": {
+    "welcome": "Bem-vindo, {name}",
+    "bot_status": "Status do bot",
+    "bot_idle": "Parado",
+    "bot_running": "Em execução",
+    "bot_cloud_stub": "A automação do bot ainda não está disponível na nuvem. Use o app desktop para automação no LinkedIn, ou aguarde a versão com worker na nuvem.",
+    "start_bot": "Iniciar bot",
+    "stop_bot": "Parar bot",
+    "setup_incomplete": "Complete seu perfil em Configurações para começar.",
+    "ai_not_configured": "Provedor de IA não configurado"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "coming_soon": "Em breve na versão web"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "app": {
+    "title": "JobApply Web",
+    "page_title": "JobApply — Job Application Dashboard"
+  },
+  "auth": {
+    "login_title": "Sign in",
+    "register_title": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "display_name": "Display name",
+    "invite_code": "Invite code",
+    "login_button": "Sign in",
+    "register_button": "Create account",
+    "no_account": "Don't have an account?",
+    "has_account": "Already have an account?",
+    "register_link": "Register",
+    "login_link": "Sign in",
+    "logout": "Log out",
+    "error_invalid": "Invalid email or password",
+    "error_generic": "Something went wrong. Please try again."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "workflow": "Guide",
+    "applications": "Applications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "analytics": "Analytics",
+    "resumes": "Resumes"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {name}",
+    "bot_status": "Bot status",
+    "bot_idle": "Idle",
+    "bot_running": "Running",
+    "bot_cloud_stub": "Bot automation is not available in the cloud yet. Use the desktop app for LinkedIn automation, or wait for the cloud worker release.",
+    "start_bot": "Start bot",
+    "stop_bot": "Stop bot",
+    "setup_incomplete": "Complete your profile in Settings to get started.",
+    "ai_not_configured": "AI provider not configured"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "coming_soon": "Coming soon in web version"
+  }
+}
